@@ -22,5 +22,3 @@ This project follows **feature branching** for **continuous delivery and continu
 
 
 Once developed and tested, each module's files are merged into the main branch. 
-
-Similarly, there will be branches for Calendar, alert, Chat, Voice and API modules which will all be merged back to the main branch once tested and developed
