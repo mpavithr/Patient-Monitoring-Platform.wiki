@@ -14,9 +14,12 @@ This project follows **feature branching** for **continuous delivery and continu
 
 **Main Branch** - Everything in this branch is ready for production. Anyone can use the code and files contained in this branch.
 
-Development happens in all other branches. Each module will get its own branch when being developed.
+**Device Branch** - Everything in this branch is for the development stage of the Device Module. Contains all the code and files needed for the device module.
 
-For eg: Device Branch - This branch is for the code and files needed for the device module. 
+**Calendar Branch** - Everything in this branch is for the development stage of the Calendar Module. Contains all the code and files needed for the calendar module.
+
+**Similarly, each module gets it's own branch where development occurs.
+
 
 Once developed and tested, each module's files are merged into the main branch. 
 
