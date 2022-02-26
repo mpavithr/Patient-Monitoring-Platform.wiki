@@ -1,4 +1,4 @@
-# Welcome to the Patient-Monitoring-Platform wiki about this repository's branching strategy!
+## Welcome to the Patient-Monitoring-Platform wiki about this repository's branching strategy!
 
 This project will be managed in this repository.
 
@@ -10,7 +10,7 @@ Each module will have it's own directory.
 
 This project follows **feature branching** for **continuous delivery and continuous integration**. Each module to be developed in this project is considered a feature.
 
-## The following are the branches:
+### The following are the branches:
 
 **Main Branch** - Everything in this branch is ready for production. Anyone can use the code and files contained in this branch.
 
