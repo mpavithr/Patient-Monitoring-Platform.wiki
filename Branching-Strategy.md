@@ -18,7 +18,7 @@ This project follows **feature branching** for **continuous delivery and continu
 
 **Calendar Branch** - Everything in this branch is for the development stage of the Calendar Module. Contains all the code and files needed for the calendar module.
 
-**Similarly, each module gets it's own branch where development occurs.
+**Similarly, each module gets it's own branch where development occurs.**
 
 
 Once developed and tested, each module's files are merged into the main branch. 
