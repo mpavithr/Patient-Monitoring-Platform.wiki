@@ -1,1 +1,1 @@
-Have fun exploring the repository :)
+A repository by Meenakshi Pavithran :)
