@@ -67,3 +67,18 @@ When it comes to measurements,
 `DELETE` - this method allows the patient/medical professional to delete their/any measurement from the system if he or she wishes, granted the measurement is present in the system. The edge case of deleting a measurement not present is handled in a sample web application.
 
 `PUT` - this method allows the patient/medical professional to update their/any measurement. Granted that the measurement is already present in the system. That particular edge case is also handled in a sample web application.
+
+### web_apps_REST_API
+
+This folder contains many sample web applications to test the RESTFUL system. You may run any of the code files by first running `device_module_RESTAPI.py` and then running a file present in this folder. 
+
+The way the sample web applications work is that it may ask you (the person running the code) to enter a device json file or a measurement json file. The device json file should contain info about every device that the administrator wishes to register in the system. The measurement json file should contain info about measurements of patients. Look at `devices.json` and `measurements.json` for an idea of valid device and measurements json files. 
+
+The web applications will then use POST to enter the devices and measurements into the device database and measurement database.
+
+Then the web apps test the GET, POST, PUT, DELETE methods.
+
+### device_module_unit_tests.py
+
+When entering a new entry to the device database or the measurement database, a json file is asked as input. To test whether the input is a json file, whether the files are valid and so on and so forth, device_module_unit_tests.py was created to make sure that every entry that is going to be posted to the device database and the measurement database is valid. `pytest` is used to test all this. The files in `\data` are example test files.
+
