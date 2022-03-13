@@ -21,5 +21,6 @@ This project follows **feature branching** for **continuous delivery and continu
 
 **Similarly, each module gets it's own branch where development occurs.**
 
+Branches are not deleted and left as is even after the code is test and developed. If you want to see the updated code that is ready for production, everything will be on the main branch. 
 
 Once developed and tested, each module's files are merged into the main branch. 
