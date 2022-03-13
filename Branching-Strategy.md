@@ -5,6 +5,7 @@ This project will be managed in this repository.
 src
   - device
   - calendar
+  - chat
   - other modules, etc.
 Each module will have it's own directory.
 
