@@ -76,7 +76,7 @@ The way the sample web applications work is that it may ask you (the person runn
 
 The web applications will then use POST to enter the devices and measurements into the device database and measurement database.
 
-Then the web apps test the GET, POST, PUT, DELETE methods.
+Then the web apps test the `GET`, `POST`, `PUT`, `DELETE` methods.
 
 ### device_module_unit_tests.py
 
