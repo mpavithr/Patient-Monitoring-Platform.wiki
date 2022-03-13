@@ -1,6 +1,6 @@
 # Device Module
 
-## Registering Devices
+## Devices
 
 Patient Data is recorded from devices that are registered with the system. Devices must be registered and each device when registered will be assigned a unique indentifier assigned to the system. Administrator users can use the REST API (device_module_RESTAPI.py) to register devices by using `device/POST` which will then enter a new device entry into the device database. Every new entry in the device database can be identified by a unique identifier called the device_id. 
 
@@ -31,3 +31,39 @@ Each measurement entry in the database has the following fields AKA column names
 4. `machineID` - an `int` value which corresponds to the type of device the device is. (1. Thermometer, 2. BP Monitor, 3. Oximeter, 4. Weighing Scale, 5. Glucometer, 6. Height scale)
 5. `date_assigned` - a `string` value which corresponds to the date the instruction to take the measurement was assigned by a medical professional to a patient. The field value should be in ISO 8601 format.
 6. `date_returned` - an `string` value which corresponds to the date the measurement taken of a patient was returned to the system. The field value should be in ISO 8601 format.
+
+## Code in the `src/device` folder
+
+Highly recommended to read this section to understand how the device module code in this repository works!
+
+How to run this file?
+
+`python3 device_module_RESTAPI.py`
+
+This launches a web service.
+
+While this file is running, you may run any of the web applications present in /web_apps_REST_API folder to test out this RESTFUL system.
+
+### device_module_RESTAPI.py
+
+FLASK is used as the WEB service platform. This code file integrates the device module to become a RESTFUL system.
+
+When it comes to devices, 
+
+`GET` - this method allows the user to retrieve any device in the device database through the unique device ID of every device. If a device is not registered in the system, the method will let the user know that there is no such device ID (this edge case is handled in a sample web application). 
+
+`POST` - this method allows the administrator to enter a new device into the device database granted the device ID is not already present in the device database. If such a scenario arises, that edge case is handled in a sample web application
+
+`DELETE` - this method allows the administrator to delete a device from the system if he or she wishes, granted the device is present in the system. The edge case of deleting an absent device is handled in a sample web application.
+
+`PUT` - this method allows the administrator to update a device's device entry fields. Granted that the device the administrator wants to update is already present in the system. That particular edge case is also handled in a sample web application.
+
+When it comes to measurements, 
+
+`GET` - this method allows the patient/medical professional to retrieve their/any measurement data in the measurement database through the unique measurement ID of every entry. If no such measurement exists, the method will let the user know that there is no such measurement (this edge case is handled in a sample web application). 
+
+`POST` - this method allows the patient/medical professional to enter a new measurement into the measurement database granted the measurement was not already entered. If such a scenario arises, that edge case is handled in a sample web application
+
+`DELETE` - this method allows the patient/medical professional to delete their/any measurement from the system if he or she wishes, granted the measurement is present in the system. The edge case of deleting a measurement not present is handled in a sample web application.
+
+`PUT` - this method allows the patient/medical professional to update their/any measurement. Granted that the measurement is already present in the system. That particular edge case is also handled in a sample web application.
