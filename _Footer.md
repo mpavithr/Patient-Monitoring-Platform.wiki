@@ -1,1 +1,1 @@
-Have fun exploring :)
+Have fun exploring the repository :)
