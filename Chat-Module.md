@@ -21,3 +21,9 @@ Messages are stored as strings in the database. Each chat log is unique and cont
 To log messages to a chat, use the chat_module_RESTAPI.py to post a message onto the chat database. 
 
 To retrieve messages from the database, that can be done through any of the identifying information as shown in the json above.
+
+The database I selected for the chat module is SQLAlchemy - a type of relational database.
+
+## API Definitions for Chat Module
+
+## API User Stories for Chat Module
